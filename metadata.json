@@ -1,0 +1,5 @@
+{
+  "name": "Image Annotation AI",
+  "description": "An intelligent web application that automatically adds annotations (arrows and text labels) to user-uploaded images using Gemini. Users can then edit these annotations and export the final image in various formats like PNG, JPG, PDF, or PowerPoint.",
+  "requestFramePermissions": []
+}
